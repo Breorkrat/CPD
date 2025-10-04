@@ -1,0 +1,470 @@
+// Versão reduzida de log.txt, onde a visualização dos arrays foi truncada
+
+Array Crescente de tamanho 100 gerado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19...
+
+Ordenando array por Bubblesort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 0
+Quantidade de comparações: 99
+Tempo de processamento: 0.000004 segundos
+
+Ordenando array por Quicksort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 0
+Quantidade de comparações: 4949
+Tempo de processamento: 0.000034 segundos
+
+Ordenando array por Shakesort...
+
+Array ordenado: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22...
+Quantidade de trocas: 100
+Quantidade de comparações: 297
+Tempo de processamento: 0.000004 segundos
+
+Ordenando array por Combsort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 0
+Quantidade de comparações: 917
+Tempo de processamento: 0.000007 segundos
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 219
+Quantidade de comparações: 480
+Tempo de processamento: 0.000011 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 219
+Quantidade de comparações: 741
+Tempo de processamento: 0.000013 segundos
+
+Array Decrescente de tamanho 100 gerado: 100 99 98 97 96 95 94 93 92 91 90 89 88 87 86 85 84 83 82...
+
+Ordenando array por Bubblesort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 4950
+Quantidade de comparações: 4950
+Tempo de processamento: 0.000070 segundos
+
+Ordenando array por Quicksort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 50
+Quantidade de comparações: 4950
+Tempo de processamento: 0.000035 segundos
+
+Ordenando array por Shakesort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 4950
+Quantidade de comparações: 5050
+Tempo de processamento: 0.000068 segundos
+
+Ordenando array por Combsort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 122
+Quantidade de comparações: 1118
+Tempo de processamento: 0.000011 segundos
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 271
+Quantidade de comparações: 514
+Tempo de processamento: 0.000014 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 271
+Quantidade de comparações: 757
+Tempo de processamento: 0.000014 segundos
+
+Array Randômico de tamanho 100 gerado: 66 40 81 41 12 58 21 40 35 43 74 43 17 4 96 62 92 48 98...
+
+Ordenando array por Bubblesort...
+
+Array ordenado: 0 0 0 1 1 4 4 4 5 6 7 8 9 12 14 16 16 17 19 20 20 20 21...
+Quantidade de trocas: 2479
+Quantidade de comparações: 4814
+Tempo de processamento: 0.000070 segundos
+
+Ordenando array por Quicksort...
+
+Array ordenado: 0 0 0 1 1 4 4 4 5 6 7 8 9 12 14 16 16 17 19 20 20 20 21...
+Quantidade de trocas: 140
+Quantidade de comparações: 718
+Tempo de processamento: 0.000021 segundos
+
+Ordenando array por Shakesort...
+
+Array ordenado: 0 0 0 1 1 4 4 4 5 6 7 8 9 12 14 16 16 17 19 20 20 20 21...
+Quantidade de trocas: 2479
+Quantidade de comparações: 3922
+Tempo de processamento: 0.000057 segundos
+
+Ordenando array por Combsort...
+
+Array ordenado: 0 0 0 1 1 4 4 4 5 6 7 8 9 12 14 16 16 17 19 20 20 20 21...
+Quantidade de trocas: 235
+Quantidade de comparações: 1118
+Tempo de processamento: 0.000017 segundos
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 0 0 0 1 1 4 4 4 5 6 7 8 9 12 14 16 16 17 19 20 20 20 21...
+Quantidade de trocas: 327
+Quantidade de comparações: 649
+Tempo de processamento: 0.000020 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 0 0 0 1 1 4 4 4 5 6 7 8 9 12 14 16 16 17 19 20 20 20 21...
+Quantidade de trocas: 283
+Quantidade de comparações: 944
+Tempo de processamento: 0.000022 segundos
+
+
+Array Crescente de tamanho 1000 gerado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19...
+
+Ordenando array por Bubblesort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 0
+Quantidade de comparações: 999
+Tempo de processamento: 0.000008 segundos
+
+Ordenando array por Quicksort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 0
+Quantidade de comparações: 499499
+Tempo de processamento: 0.003021 segundos
+
+Ordenando array por Shakesort...
+
+Array ordenado: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22...
+Quantidade de trocas: 1000
+Quantidade de comparações: 2997
+Tempo de processamento: 0.000025 segundos
+
+Ordenando array por Combsort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 0
+Quantidade de comparações: 17736
+Tempo de processamento: 0.000109 segundos
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 3938
+Quantidade de comparações: 7987
+Tempo de processamento: 0.000110 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 3938
+Quantidade de comparações: 12036
+Tempo de processamento: 0.000127 segundos
+
+Array Decrescente de tamanho 1000 gerado: 1000 999 998 997 996 995 994 993 992 991 990 989 988 987 986 985 984 983 982...
+
+Ordenando array por Bubblesort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 499500
+Quantidade de comparações: 499500
+Tempo de processamento: 0.005567 segundos
+
+Ordenando array por Quicksort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 500
+Quantidade de comparações: 499500
+Tempo de processamento: 0.002279 segundos
+
+Ordenando array por Shakesort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 499500
+Quantidade de comparações: 500500
+Tempo de processamento: 0.004819 segundos
+
+Ordenando array por Combsort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 1582
+Quantidade de comparações: 19737
+Tempo de processamento: 0.000143 segundos
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 4262
+Quantidade de comparações: 8406
+Tempo de processamento: 0.000133 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 4262
+Quantidade de comparações: 12550
+Tempo de processamento: 0.000180 segundos
+
+Array Randômico de tamanho 1000 gerado: 284 323 574 106 450 198 880 81 319 849 663 339 624 65 260 663 22 511 249...
+
+Ordenando array por Bubblesort...
+
+Array ordenado: 0 0 2 2 2 3 3 3 4 5 5 6 7 8 8 12 12 13 13 16 16 16 18...
+Quantidade de trocas: 254192
+Quantidade de comparações: 492125
+Tempo de processamento: 0.004690 segundos
+
+Ordenando array por Quicksort...
+
+Array ordenado: 0 0 2 2 2 3 3 3 4 5 5 6 7 8 8 12 12 13 13 16 16 16 18...
+Quantidade de trocas: 2148
+Quantidade de comparações: 12584
+Tempo de processamento: 0.000215 segundos
+
+Ordenando array por Shakesort...
+
+Array ordenado: 0 0 2 2 2 3 3 3 4 5 5 6 7 8 8 12 12 13 13 16 16 16 18...
+Quantidade de trocas: 254192
+Quantidade de comparações: 389344
+Tempo de processamento: 0.004089 segundos
+
+Ordenando array por Combsort...
+
+Array ordenado: 0 0 2 2 3 2 3 3 4 5 5 6 7 8 8 12 12 13 13 16 16 16 18...
+Quantidade de trocas: 4145
+Quantidade de comparações: 19737
+Tempo de processamento: 0.000310 segundos
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 0 0 2 2 2 3 3 3 4 5 5 6 7 8 8 12 12 13 13 16 16 16 18...
+Quantidade de trocas: 4879
+Quantidade de comparações: 10124
+Tempo de processamento: 0.000267 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 0 0 2 2 2 3 3 3 4 5 5 6 7 8 8 12 12 13 13 16 16 16 18...
+Quantidade de trocas: 5516
+Quantidade de comparações: 15623
+Tempo de processamento: 0.000312 segundos
+
+
+Array Crescente de tamanho 10000 gerado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19...
+
+Ordenando array por Bubblesort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 0
+Quantidade de comparações: 9999
+Tempo de processamento: 0.000030 segundos
+
+Ordenando array por Quicksort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 0
+Quantidade de comparações: 49994999
+Tempo de processamento: 0.159284 segundos
+
+Ordenando array por Shakesort...
+
+Array ordenado: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22...
+Quantidade de trocas: 10000
+Quantidade de comparações: 29997
+Tempo de processamento: 0.000097 segundos
+
+Ordenando array por Combsort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 0
+Quantidade de comparações: 266771
+Tempo de processamento: 0.000712 segundos
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 54613
+Quantidade de comparações: 113631
+Tempo de processamento: 0.000767 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 54613
+Quantidade de comparações: 172649
+Tempo de processamento: 0.000794 segundos
+
+Array Decrescente de tamanho 10000 gerado: 10000 9999 9998 9997 9996 9995 9994 9993 9992 9991 9990 9989 9988 9987 9986 9985 9984 9983 9982...
+
+Ordenando array por Bubblesort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 49995000
+Quantidade de comparações: 49995000
+Tempo de processamento: 0.337620 segundos
+
+Ordenando array por Quicksort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 5000
+Quantidade de comparações: 49995000
+Tempo de processamento: 0.123848 segundos
+
+Ordenando array por Shakesort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 49995000
+Quantidade de comparações: 50005000
+Tempo de processamento: 0.531802 segundos
+
+Ordenando array por Combsort...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 20078
+Quantidade de comparações: 286772
+Tempo de processamento: 0.001931 segundos
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 59545
+Quantidade de comparações: 117534
+Tempo de processamento: 0.001825 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 59545
+Quantidade de comparações: 175523
+Tempo de processamento: 0.002107 segundos
+
+Array Randômico de tamanho 10000 gerado: 8715 5137 2003 8099 6986 2707 7861 2985 1322 7160 6645 5473 1650 1027 8338 1103 5710 1249 6507...
+
+Ordenando array por Bubblesort...
+
+Array ordenado: 0 1 2 2 2 3 3 3 4 4 10 10 11 11 11 13 13 14 16 18 21 21 21...
+Quantidade de trocas: 24968727
+Quantidade de comparações: 49910529
+Tempo de processamento: 0.598584 segundos
+
+Ordenando array por Quicksort...
+
+Array ordenado: 0 1 2 2 2 3 3 3 4 4 10 10 11 11 11 13 13 14 16 18 21 21 21...
+Quantidade de trocas: 28883
+Quantidade de comparações: 183999
+Tempo de processamento: 0.002079 segundos
+
+Ordenando array por Shakesort...
+
+Array ordenado: 0 1 2 2 2 3 3 3 4 4 10 10 11 11 11 13 13 14 16 18 21 21 21...
+Quantidade de trocas: 24968727
+Quantidade de comparações: 37502500
+Tempo de processamento: 0.277528 segundos
+
+Ordenando array por Combsort...
+
+Array ordenado: 0 1 2 2 2 3 3 3 4 4 10 10 11 11 11 13 13 14 16 18 21 21 21...
+Quantidade de trocas: 60402
+Quantidade de comparações: 286772
+Tempo de processamento: 0.002230 segundos
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 0 1 2 2 2 3 3 3 4 4 10 10 11 11 11 13 13 14 16 18 21 21 21...
+Quantidade de trocas: 80532
+Quantidade de comparações: 158189
+Tempo de processamento: 0.001927 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 0 1 2 2 2 3 3 3 4 4 10 10 11 11 11 13 13 14 16 18 21 21 21..
+Quantidade de trocas: 80123
+Quantidade de comparações: 231054
+Tempo de processamento: 0.002435 segundos
+
+
+Algoritmo - Array -  Tamanho - Comparações -    Trocas   -  Tempo (s)
+     BBST -     C -      100 -          99 -           0 -  0.0000040
+     QQST -     C -      100 -        4949 -           0 -  0.0000340
+     SKST -     C -      100 -         297 -         100 -  0.0000040
+     CBST -     C -      100 -         917 -           0 -  0.0000070
+     QST2 -     C -      100 -         480 -         219 -  0.0000110
+     QST3 -     C -      100 -         741 -         219 -  0.0000130
+     BBST -     D -      100 -        4950 -        4950 -  0.0000700
+     QQST -     D -      100 -        4950 -          50 -  0.0000350
+     SKST -     D -      100 -        5050 -        4950 -  0.0000680
+     CBST -     D -      100 -        1118 -         122 -  0.0000110
+     QST2 -     D -      100 -         514 -         271 -  0.0000140
+     QST3 -     D -      100 -         757 -         271 -  0.0000140
+     BBST -     R -      100 -        4814 -        2479 -  0.0000700
+     QQST -     R -      100 -         718 -         140 -  0.0000210
+     SKST -     R -      100 -        3922 -        2479 -  0.0000570
+     CBST -     R -      100 -        1118 -         235 -  0.0000170
+     QST2 -     R -      100 -         649 -         327 -  0.0000200
+     QST3 -     R -      100 -         944 -         283 -  0.0000220
+     BBST -     C -     1000 -         999 -           0 -  0.0000080
+     QQST -     C -     1000 -      499499 -           0 -  0.0030210
+     SKST -     C -     1000 -        2997 -        1000 -  0.0000250
+     CBST -     C -     1000 -       17736 -           0 -  0.0001090
+     QST2 -     C -     1000 -        7987 -        3938 -  0.0001100
+     QST3 -     C -     1000 -       12036 -        3938 -  0.0001270
+     BBST -     D -     1000 -      499500 -      499500 -  0.0055670
+     QQST -     D -     1000 -      499500 -         500 -  0.0022790
+     SKST -     D -     1000 -      500500 -      499500 -  0.0048190
+     CBST -     D -     1000 -       19737 -        1582 -  0.0001430
+     QST2 -     D -     1000 -        8406 -        4262 -  0.0001330
+     QST3 -     D -     1000 -       12550 -        4262 -  0.0001800
+     BBST -     R -     1000 -      492125 -      254192 -  0.0046900
+     QQST -     R -     1000 -       12584 -        2148 -  0.0002150
+     SKST -     R -     1000 -      389344 -      254192 -  0.0040890
+     CBST -     R -     1000 -       19737 -        4145 -  0.0003100
+     QST2 -     R -     1000 -       10124 -        4879 -  0.0002670
+     QST3 -     R -     1000 -       15623 -        5516 -  0.0003120
+     BBST -     C -    10000 -        9999 -           0 -  0.0000300
+     QQST -     C -    10000 -    49994999 -           0 -  0.1592840
+     SKST -     C -    10000 -       29997 -       10000 -  0.0000970
+     CBST -     C -    10000 -      266771 -           0 -  0.0007120
+     QST2 -     C -    10000 -      113631 -       54613 -  0.0007670
+     QST3 -     C -    10000 -      172649 -       54613 -  0.0007940
+     BBST -     D -    10000 -    49995000 -    49995000 -  0.3376200
+     QQST -     D -    10000 -    49995000 -        5000 -  0.1238480
+     SKST -     D -    10000 -    50005000 -    49995000 -  0.5318020
+     CBST -     D -    10000 -      286772 -       20078 -  0.0019310
+     QST2 -     D -    10000 -      117534 -       59545 -  0.0018250
+     QST3 -     D -    10000 -      175523 -       59545 -  0.0021070
+     BBST -     R -    10000 -    49910529 -    24968727 -  0.5985840
+     QQST -     R -    10000 -      183999 -       28883 -  0.0020790
+     SKST -     R -    10000 -    37502500 -    24968727 -  0.2775280
+     CBST -     R -    10000 -      286772 -       60402 -  0.0022300
+     QST2 -     R -    10000 -      158189 -       80532 -  0.0019270
+     QST3 -     R -    10000 -      231054 -       80123 -  0.0024350
+
+Ordenando array por Quicksort 2...
+
+Array ordenado: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23...
+Quantidade de trocas: 715030
+Quantidade de comparações: 1468946
+Tempo de processamento: 0.008478 segundos
+
+Ordenando array por Quicksort 3...
+
+Array ordenado: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1...
+Quantidade de trocas: 715030
+Quantidade de comparações: 2937892
+Tempo de processamento: 0.012897 segundos

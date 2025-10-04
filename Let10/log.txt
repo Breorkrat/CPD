@@ -1,0 +1,10 @@
+Counting Sort - Vetor 1 (1000 elementos): 0.0011 segundos
+Counting Sort - Vetor 2 (10000 elementos): 0.0012 segundos
+Radix Sort LSD - Vetor 1 (1000 elementos): 0.0002 segundos
+Radix Sort LSD - Vetor 2 (10000 elementos): 0.0012 segundos
+Radix Sort MSD - Vetor 1 (1000 elementos): 0.0002 segundos
+Radix Sort MSD - Vetor 2 (10000 elementos): 0.0018 segundos
+
+Os algorítmos executam rápidamente e parecem escalar como esperado ao aumentar a quantidade de elementos
+O counting sort surpreendentemente não teve muita diferença o aumentar o tamanho do array, acredito que seja pela criação de um array com todas as posições possíveis, o que permite rápido acesso, porém consome muita memória
+O counting sort LSD e MSD têm o comportamento esperado de crescer linearmente com a quantidade de elementos, já que com 10 vezes mais números, o LSD foi de 0.002 para 0.0012, e o MSD teve aproximadamente o dobro de tempo para ordenar um array 10 vezes maior, indo de 0.0002 segundos para 0.0018 segundos.
